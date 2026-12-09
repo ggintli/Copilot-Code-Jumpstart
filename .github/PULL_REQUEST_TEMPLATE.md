@@ -14,7 +14,7 @@
 ## Checklist
 
 - [ ] The prompt in `PROMPT.md` reproduces the app in Copilot Code (`/app`).
-- [ ] `npm run build` passes, and the app runs with mock data on a fresh clone.
+- [ ] `npm run build` passes in the sample's `app/` folder, and the app runs with mock data on a fresh clone.
 - [ ] No `ms.config.json`, `generated/`, `.ms/`, `.env.local`, secrets or IDs are committed.
 - [ ] Sample data is fictional (`contoso.example`).
 - [ ] Loading, empty and error states; labelled controls; keyboard navigation.

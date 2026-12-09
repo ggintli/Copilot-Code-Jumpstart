@@ -38,9 +38,9 @@ A board and task tracker for team leads who run small projects in spreadsheets: 
 | Tasks | `app/src/data/` | SharePoint list `Project Tasks` (`shared_sharepointonline`, table) |
 | People | `app/src/data/` | Office 365 Users (`shared_office365users`, action) |
 
-Follow-up prompt: see [PROMPT.md](PROMPT.md#connect-real-data-optional). Full walkthrough: [Connect real data](../../../getting-started/03-connect-real-data.md).
+Follow-up prompt: see [PROMPT.md](PROMPT.md#connect-real-data-optional). Full walkthrough: [Connect real data](../../../docs/getting-started/03-connect-real-data.md).
 
 ## Learn more
 
-- [Prompting for apps](../../../best-practices/prompting-for-apps.md)
+- [Prompting for apps](../../../docs/best-practices/prompting-for-apps.md)
 - [SharePoint connector](https://learn.microsoft.com/en-us/connectors/sharepointonline/)

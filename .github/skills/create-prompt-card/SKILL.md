@@ -18,7 +18,7 @@ If the user already built the app, read its source to fill these in, and describ
 
 ## 2. Write the card
 
-- Copy `templates/PROMPT-CARD-TEMPLATE.md` to `samples/<persona>/<kebab-name>/PROMPT.md` and fill every section.
+- Copy `.github/templates/PROMPT-CARD-TEMPLATE.md` to `samples/<persona>/<kebab-name>/PROMPT.md` and fill every section.
 - Keep the standard data rules: fictional data at `contoso.example`, browser storage, all data access in `src/data/`, a **Reset sample data** button.
 - Keep the standard quality bar block and the line "Don't publish until I say 'publish'."
 - Spell out facts Copilot can't guess (API limits, field meanings), and say what not to do.
@@ -26,8 +26,8 @@ If the user already built the app, read its source to fill these in, and describ
 
 ## 3. Write the sample README
 
-- Copy `templates/SAMPLE-README-TEMPLATE.md` to `samples/<persona>/<kebab-name>/README.md` and fill in the front matter (`status: prompt-only` until reference source exists).
-- Add the sample to the table in `samples/README.md` and to its page in `personas/`.
+- Copy `.github/templates/SAMPLE-README-TEMPLATE.md` to `samples/<persona>/<kebab-name>/README.md` and fill in the front matter (`status: prompt-only` until reference source exists).
+- Add the sample to the table in `samples/README.md` and to its page in `docs/personas/`.
 
 ## 4. Check before finishing
 

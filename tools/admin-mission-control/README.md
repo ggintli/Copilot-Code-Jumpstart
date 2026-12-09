@@ -43,7 +43,7 @@ This is the starter **admin helper tool** for the jumpstart. Admins build it in 
 
 ## Design principles worth copying
 
-This prompt is also a good example of [prompting for apps](../../best-practices/prompting-for-apps.md):
+This prompt is also a good example of [prompting for apps](../../docs/best-practices/prompting-for-apps.md):
 
 - **Live data only.** Every number comes from a verified read.
 - **Honest UI.** When an API doesn't expose something (for example per-app credit use or the exact connection bound to an app), the app says so instead of showing zero.
@@ -56,6 +56,6 @@ Not included yet. It will be added from a working tenant build. Until then, the 
 
 ## Learn more
 
-- [Governance and security](../../best-practices/governance-and-security.md)
+- [Governance and security](../../docs/best-practices/governance-and-security.md)
 - [Data policies](https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention)
 - [Usage-based billing and Copilot Credits](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits)

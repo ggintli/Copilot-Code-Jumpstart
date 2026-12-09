@@ -41,5 +41,5 @@ Follow-up prompt: see [PROMPT.md](PROMPT.md#connect-real-data-optional).
 
 ## Learn more
 
-- [Data and connectors](../../../best-practices/data-and-connectors.md): choosing SharePoint vs Dataverse
+- [Data and connectors](../../../docs/best-practices/data-and-connectors.md): choosing SharePoint vs Dataverse
 - [Microsoft Dataverse connector](https://learn.microsoft.com/en-us/connectors/commondataserviceforapps/)

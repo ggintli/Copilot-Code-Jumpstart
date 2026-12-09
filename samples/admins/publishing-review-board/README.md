@@ -42,5 +42,5 @@ Follow-up prompt: see [PROMPT.md](PROMPT.md#connect-real-data-optional).
 
 ## Learn more
 
-- [Governance and security](../../../best-practices/governance-and-security.md)
+- [Governance and security](../../../docs/best-practices/governance-and-security.md)
 - [Data policies](https://learn.microsoft.com/en-us/power-platform/admin/wp-data-loss-prevention)

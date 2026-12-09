@@ -1,6 +1,6 @@
 # Prompting for apps
 
-A good app prompt reads like a short spec: who it's for, what data it uses, which pages it has, what actions people take, and how good it must be. The prompt cards in this repo all follow that shape. Start from the [template](../templates/PROMPT-CARD-TEMPLATE.md).
+A good app prompt reads like a short spec: who it's for, what data it uses, which pages it has, what actions people take, and how good it must be. The prompt cards in this repo all follow that shape. Start from the [template](../../.github/templates/PROMPT-CARD-TEMPLATE.md).
 
 ## The five parts of a great app prompt
 
@@ -16,7 +16,7 @@ A good app prompt reads like a short spec: who it's for, what data it uses, whic
 
 - **Start with sample data.** Ask for realistic, fictional data so you can judge the UX before connecting anything real.
 - **Ask for one data module.** "Put all data access behind `src/data/`" keeps real-data changes small and safe later.
-- **Name the facts Copilot can't know.** API quirks, limits and field meanings belong in the prompt. The [Admin Mission Control](../tools/admin-mission-control/) card is a good example.
+- **Name the facts Copilot can't know.** API quirks, limits and field meanings belong in the prompt. The [Admin Mission Control](../../tools/admin-mission-control/) card is a good example.
 - **Say what not to do.** "No sample data", "No deletes", "Don't publish until I say 'publish'".
 - **Ask for honesty in the UI.** "When something isn't available, say why instead of showing empty data."
 - **Iterate in small steps.** One change per message is easier to check and undo.

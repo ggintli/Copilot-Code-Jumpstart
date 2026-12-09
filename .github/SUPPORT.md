@@ -2,7 +2,7 @@
 
 ## How to get help
 
-- **Questions, ideas and feedback about this repo:** open a [GitHub issue](../../issues) or start a discussion.
+- **Questions, ideas and feedback about this repo:** open a [GitHub issue](../../../issues) or start a discussion.
 - **Copilot Managed Runtime platform, `ms` CLI or SDK bugs:** file them in [microsoft/Copilot-Managed-Runtime](https://github.com/microsoft/Copilot-Managed-Runtime/issues).
 - **Product support for your tenant:** use your normal Microsoft support channel.
 

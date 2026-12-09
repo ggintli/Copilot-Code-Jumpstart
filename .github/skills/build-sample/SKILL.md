@@ -7,7 +7,7 @@ description: Build one of the Copilot Code Jumpstart sample apps from its prompt
 
 ## 1. Find the sample
 
-- The catalog is `samples/README.md`. Persona pages are in `personas/`. The Admin Mission Control tool is in `tools/admin-mission-control/`.
+- The catalog is `samples/README.md`. Persona pages are in `docs/personas/`. The Admin Mission Control tool is in `tools/admin-mission-control/`.
 - If the user asks which samples exist, answer from the catalog: name, who it's for and one line about what it does. Then ask which one to build.
 - If the request is ambiguous, offer the two or three closest matches as choices.
 

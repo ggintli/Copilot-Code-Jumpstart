@@ -45,4 +45,4 @@ This app is for adoption and license allocation, not for judging individuals. Re
 ## Learn more
 
 - [Microsoft Copilot adoption](https://adoption.microsoft.com/en-us/copilot/)
-- [Governance and security](../../../best-practices/governance-and-security.md)
+- [Governance and security](../../../docs/best-practices/governance-and-security.md)

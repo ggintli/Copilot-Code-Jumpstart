@@ -40,4 +40,4 @@ Follow-up prompt: see [PROMPT.md](PROMPT.md#connect-real-data-optional).
 ## Learn more
 
 - [Excel Online (Business) connector](https://learn.microsoft.com/en-us/connectors/excelonlinebusiness/)
-- [Prompting for apps](../../../best-practices/prompting-for-apps.md)
+- [Prompting for apps](../../../docs/best-practices/prompting-for-apps.md)

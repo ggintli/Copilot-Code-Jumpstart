@@ -43,4 +43,4 @@ Follow-up prompt: see [PROMPT.md](PROMPT.md#connect-real-data-optional).
 
 ## Learn more
 
-- [App quality checklist](../../../best-practices/app-quality-checklist.md)
+- [App quality checklist](../../../docs/best-practices/app-quality-checklist.md)

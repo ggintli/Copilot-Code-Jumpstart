@@ -13,7 +13,7 @@ You'll recreate a sample app from its prompt card. No code, no setup.
 
 **Or paste a prompt card anywhere:**
 
-1. Pick a sample from the [catalog](../samples/README.md). A good first one is [Team Project Tracker](../samples/citizen-developers/team-project-tracker/).
+1. Pick a sample from the [catalog](../../samples/README.md). A good first one is [Team Project Tracker](../../samples/citizen-developers/team-project-tracker/).
 2. Open its `PROMPT.md` and copy everything between **Prompt (copy from here)** and **(end of prompt)**.
 3. Open the **Code** tab in Microsoft Copilot and type `/app`.
 4. Paste the prompt and send it.

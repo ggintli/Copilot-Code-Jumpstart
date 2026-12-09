@@ -13,9 +13,9 @@ You know infrastructure, identity and automation. Copilot Code lets you put a go
 
 | App | What it helps with |
 |---|---|
-| [Azure Cost Explorer](../samples/azure-professionals/azure-cost-explorer/) | Cost by service, resource group and tag; budgets; anomalies; untagged spend |
-| [Tagging & Compliance Auditor](../samples/azure-professionals/tagging-compliance-auditor/) | Tag compliance against your standard, with copy-ready fix commands |
-| [Incident & Runbook Board](../samples/azure-professionals/incident-runbook-board/) | Incidents, timelines, runbook checklists and response metrics |
+| [Azure Cost Explorer](../../samples/azure-professionals/azure-cost-explorer/) | Cost by service, resource group and tag; budgets; anomalies; untagged spend |
+| [Tagging & Compliance Auditor](../../samples/azure-professionals/tagging-compliance-auditor/) | Tag compliance against your standard, with copy-ready fix commands |
+| [Incident & Runbook Board](../../samples/azure-professionals/incident-runbook-board/) | Incidents, timelines, runbook checklists and response metrics |
 
 ## Patterns worth reusing
 
@@ -25,4 +25,4 @@ You know infrastructure, identity and automation. Copilot Code lets you put a go
 
 ## Links
 
-See [Helpful resources › Azure professionals](../links/helpful-links.md#azure-professionals).
+See [Helpful resources › Azure professionals](../helpful-resources.md#azure-professionals).

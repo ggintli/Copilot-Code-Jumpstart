@@ -22,7 +22,7 @@ Every app built with Copilot Code, Copilot Cowork, Copilot Studio or the SDK run
 - [ ] **Set sharing rules.** Decide whether apps can be shared organization-wide and whether guest sharing is allowed.
 - [ ] **Decide on the Fabric backend (preview).** It is controlled by the **Allow Backend as a Service (Fabric) for Copilot Managed Runtime** rule in the Microsoft 365 admin center. See [Fabric integration](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/backend-integration/fabric-integration).
 - [ ] **Plan spend.** Set up Copilot Credits cost management. See [Licensing and cost](licensing-and-cost.md).
-- [ ] **Watch the inventory.** Review new apps, owners and connectors regularly. The [Admin Mission Control](../tools/admin-mission-control/) prompt builds a dashboard for this.
+- [ ] **Watch the inventory.** Review new apps, owners and connectors regularly. The [Admin Mission Control](../../tools/admin-mission-control/) prompt builds a dashboard for this.
 - [ ] **Publish a short internal guide** for makers: where to build, what's allowed, who to ask. The [getting-started guides](../getting-started/) are a good base.
 
 ## For Azure professionals

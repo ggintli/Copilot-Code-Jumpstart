@@ -17,13 +17,13 @@ Every sample has a **prompt card** (`PROMPT.md`) you can paste into Copilot Code
 | [Expense & Travel Request Calculator](information-workers/expense-travel-calculator/) | Information workers | Beginner | SharePoint, Office 365 Users, Office 365 Outlook | ✅ | Planned |
 | [Customer Feedback Analyzer](information-workers/feedback-analyzer/) | Information workers | Intermediate | Excel Online (Business) | ✅ | Planned |
 
-New here? Start with [Team Project Tracker](citizen-developers/team-project-tracker/) and the [getting-started guide](../getting-started/).
+New here? Start with [Team Project Tracker](citizen-developers/team-project-tracker/) and the [getting-started guide](../docs/getting-started/).
 
 ## Build any sample in Copilot Code
 
 Add this repository as a project in Copilot Code, start a session and ask, for example, **"Build the Asset Check-in/out sample."** Copilot follows the prompt card and builds the app in `my-apps/` (git-ignored), so your app stays separate from the jumpstart. You can also paste any `PROMPT.md` after `/app` in any Code session.
 
-When reference source is added, run it with `npm install` and `npm run dev -w samples/<persona>/<app>/app`.
+When reference source is added, run it from its folder: `cd samples/<persona>/<app>/app`, then `npm install` and `npm run dev`.
 
 ## Every sample follows the same pattern
 
@@ -32,4 +32,4 @@ When reference source is added, run it with `npm install` and `npm run dev -w sa
 - **Quality bar:** loading, empty and error states; labelled, keyboard-friendly controls; confirmations before destructive actions.
 - **Standalone:** copy one `app/` folder anywhere and register it with `ms app init`.
 
-Want to add one? See [CONTRIBUTING.md](../CONTRIBUTING.md).
+Want to add one? See [CONTRIBUTING.md](../.github/CONTRIBUTING.md).

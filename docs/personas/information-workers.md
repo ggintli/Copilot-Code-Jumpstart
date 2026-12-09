@@ -13,9 +13,9 @@ You don't need to be a developer. If you can describe how you work, Copilot Code
 
 | App | What it helps with |
 |---|---|
-| [My Week](../samples/information-workers/my-week/) | Prepare for every meeting and never lose an action item |
-| [Expense & Travel Request Calculator](../samples/information-workers/expense-travel-calculator/) | Estimate trip costs against policy and route for approval |
-| [Customer Feedback Analyzer](../samples/information-workers/feedback-analyzer/) | Turn survey and support feedback into themes and trends |
+| [My Week](../../samples/information-workers/my-week/) | Prepare for every meeting and never lose an action item |
+| [Expense & Travel Request Calculator](../../samples/information-workers/expense-travel-calculator/) | Estimate trip costs against policy and route for approval |
+| [Customer Feedback Analyzer](../../samples/information-workers/feedback-analyzer/) | Turn survey and support feedback into themes and trends |
 
 ## Good to know
 
@@ -25,4 +25,4 @@ You don't need to be a developer. If you can describe how you work, Copilot Code
 
 ## Links
 
-See [Helpful resources › Information workers](../links/helpful-links.md#information-workers).
+See [Helpful resources › Information workers](../helpful-resources.md#information-workers).

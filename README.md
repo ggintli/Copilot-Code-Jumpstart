@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Copilot Code Jumpstart" width="100%">
+  <img src=".github/assets/header.svg" alt="Copilot Code Jumpstart" width="100%">
 </p>
 
 <p align="center">
@@ -10,10 +10,10 @@
 <p align="center">
   <a href="#use-it-in-copilot-code">Quickstart</a> ·
   <a href="samples/README.md">Samples</a> ·
-  <a href="getting-started/">Getting started</a> ·
-  <a href="best-practices/">Best practices</a> ·
+  <a href="docs/getting-started/">Getting started</a> ·
+  <a href="docs/best-practices/">Best practices</a> ·
   <a href="tools/">Admin tools</a> ·
-  <a href="links/helpful-links.md">Helpful resources</a>
+  <a href="docs/helpful-resources.md">Helpful resources</a>
 </p>
 
 ---
@@ -59,22 +59,22 @@ Every sample starts with fictional data, so it works with no setup. When you're 
 | Guide | For |
 |---|---|
 | [Copilot Code overview](https://learn.microsoft.com/en-us/copilot/code/overview) | What Copilot Code is, and local vs cloud sessions |
-| [Getting started](getting-started/) | Your first app, iterating, real data, publishing |
-| [Your role](personas/) | [Admins](personas/admins.md) · [Azure pros](personas/azure-professionals.md) · [Makers](personas/citizen-developers.md) · [Information workers](personas/information-workers.md) |
-| [Best practices](best-practices/) | Prompting, quality, connectors, governance, lifecycle, cost |
-| [Helpful resources](links/helpful-links.md) | Curated Microsoft Learn and GitHub resources by role |
+| [Getting started](docs/getting-started/) | Your first app, iterating, real data, publishing |
+| [Your role](docs/personas/) | [Admins](docs/personas/admins.md) · [Azure pros](docs/personas/azure-professionals.md) · [Makers](docs/personas/citizen-developers.md) · [Information workers](docs/personas/information-workers.md) |
+| [Best practices](docs/best-practices/) | Prompting, quality, connectors, governance, lifecycle, cost |
+| [Helpful resources](docs/helpful-resources.md) | Curated Microsoft Learn and GitHub resources by role |
 
 ## Contributing
 
-New sample, better prompt, broken link? Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). AI agents working in this repo should read [AGENTS.md](AGENTS.md). You can ask Copilot Code to do most of the work: *"Turn my app into a prompt card for this repo."*
+New sample, better prompt, broken link? Contributions are welcome. See [CONTRIBUTING.md](.github/CONTRIBUTING.md). AI agents working in this repo should read [AGENTS.md](AGENTS.md). You can ask Copilot Code to do most of the work: *"Turn my app into a prompt card for this repo."*
 
 ## Support
 
-Provided as-is, without warranty or SLA. Test in a non-production environment first. See [SUPPORT.md](SUPPORT.md). For platform issues, use [microsoft/Copilot-Managed-Runtime](https://github.com/microsoft/Copilot-Managed-Runtime/issues).
+Provided as-is, without warranty or SLA. Test in a non-production environment first. See [SUPPORT.md](.github/SUPPORT.md). For platform issues, use [microsoft/Copilot-Managed-Runtime](https://github.com/microsoft/Copilot-Managed-Runtime/issues).
 
 ## Code of Conduct
 
-This project has adopted the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md).
+This project has adopted the [Microsoft Open Source Code of Conduct](.github/CODE_OF_CONDUCT.md).
 
 ## Trademarks
 

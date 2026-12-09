@@ -17,4 +17,4 @@ Licensing changes often, so this page only points you to the right sources and t
 2. **Who runs apps?** How are app users licensed, and which connectors (Standard or Premium) do your apps use?
 3. **How is usage billed?** Which services draw on Copilot Credits in your tenant, and what spending controls and alerts have you set in the Cost management dashboard?
 4. **Where is app data stored?** Browser, SharePoint, Dataverse or the Fabric backend each have different licensing.
-5. **Who monitors it?** Name an owner for the monthly cost and inventory review. The [Admin Mission Control](../tools/admin-mission-control/) tool helps.
+5. **Who monitors it?** Name an owner for the monthly cost and inventory review. The [Admin Mission Control](../../tools/admin-mission-control/) tool helps.

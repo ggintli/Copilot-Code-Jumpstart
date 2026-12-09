@@ -7,12 +7,6 @@ instructions: |
   Never create or commit ms.config.json, generated/, .ms/ or .env.local in this repository.
   Use fictional data only, link only to public sources, and don't publish until the user says "publish".
 
-scripts:
-  - name: Setup
-    command: npm install --no-audit --no-fund
-    triggers:
-      - session.create
-
 server_ready_pattern: '(?i)Local:\s+(https?://\S+)'
 auto_open_in_browser: true
 

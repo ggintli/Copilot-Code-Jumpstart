@@ -25,11 +25,12 @@ The fastest way to a great app is many small, specific requests in the same sess
 
 ## Working with the reference source instead
 
-From the repo root:
+From the sample's `app/` folder:
 
 ```bash
+cd samples/<persona>/<app>/app
 npm install
-npm run dev -w samples/<persona>/<app>/app
+npm run dev
 ```
 
 Open the printed `Local:` URL. Edit files under `app/src/` and the page reloads.

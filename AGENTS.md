@@ -17,7 +17,7 @@ Most people open this repo as a project in Copilot Code to **build** something, 
 | Turn an idea or app into a prompt card, or contribute a sample | `create-prompt-card` |
 
 - Build user apps in `my-apps/<name>/` (git-ignored) or through Code's `/app` flow. Never inside `samples/` or `tools/`.
-- Answer questions about Copilot Code, governance or connectors from `getting-started/`, `best-practices/` and `links/helpful-links.md` first, and link to those pages.
+- Answer questions about Copilot Code, governance or connectors from `docs/` first (getting started, best practices, personas and `docs/helpful-resources.md`), and link to those pages.
 - Keep the user in control: show plans for bigger changes, confirm before anything that publishes, shares or writes to real data.
 
 ## Layout
@@ -26,9 +26,8 @@ Most people open this repo as a project in Copilot Code to **build** something, 
 - `samples/<persona>/<app>/PROMPT.md`: the prompt card. Pasting the prompt into Copilot Code (`/app`) must reproduce the app.
 - `samples/<persona>/<app>/app/`: reference source (being added). React + TypeScript + Vite, the Copilot Managed Runtime SDK (`@microsoft/cmr-apps`) and the Vite plugin (`@microsoft/cmr-apps-vite-plugin`).
 - `tools/`: admin and pro helper tools (prompt cards first; source optional).
-- `.github/skills/`: skills for Copilot Code sessions in this repo.
-- `assets/`: images for the README.
-- `getting-started/`, `best-practices/`, `links/`, `personas/`, `templates/`: documentation.
+- `docs/`: getting started, best practices, persona guides and helpful resources.
+- `.github/`: community files (contributing, support, security, code of conduct), `skills/` for Copilot Code sessions, `templates/` for new samples, and `assets/` for README images.
 
 ## Rules
 
@@ -43,8 +42,11 @@ Most people open this repo as a project in Copilot Code to **build** something, 
 
 ## Commands
 
+Each sample app is self-contained, with no root `package.json`. Run commands from the app's folder:
+
 ```bash
-npm install                                   # installs every sample (npm workspaces)
-npm run build                                 # builds every sample
-npm run dev -w samples/<persona>/<app>/app    # runs one sample with mock data
+cd samples/<persona>/<app>/app
+npm install
+npm run dev      # runs the sample with mock data
+npm run build    # type-check and production build
 ```
