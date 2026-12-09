@@ -19,12 +19,11 @@ Every sample has a **prompt card** (`PROMPT.md`) you can paste into Copilot Code
 
 New here? Start with [Team Project Tracker](citizen-developers/team-project-tracker/) and the [getting-started guide](../getting-started/).
 
-## Run any reference app
+## Build any sample in Copilot Code
 
-```bash
-npm install
-npm run dev -w samples/<persona>/<app>/app
-```
+Add this repository as a project in Copilot Code, start a session and ask, for example, **"Build the Asset Check-in/out sample."** Copilot follows the prompt card and builds the app in `my-apps/` (git-ignored), so your app stays separate from the jumpstart. You can also paste any `PROMPT.md` after `/app` in any Code session.
+
+When reference source is added, run it with `npm install` and `npm run dev -w samples/<persona>/<app>/app`.
 
 ## Every sample follows the same pattern
 

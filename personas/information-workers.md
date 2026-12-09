@@ -25,4 +25,4 @@ You don't need to be a developer. If you can describe how you work, Copilot Code
 
 ## Links
 
-See [Helpful links › Information workers](../links/helpful-links.md#information-workers).
+See [Helpful resources › Information workers](../links/helpful-links.md#information-workers).

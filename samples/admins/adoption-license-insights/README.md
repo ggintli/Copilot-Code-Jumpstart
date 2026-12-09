@@ -11,12 +11,13 @@ status: preview
 
 Turn the Microsoft Copilot usage report into adoption by department, idle licenses to review and champions to invite, without changing anything in your tenant.
 
-## Two ways to use it
+## Use it
 
-| | Recreate it with Copilot Code | Run the reference source |
-|---|---|---|
-| Best for | Learning, customizing, your own variant | Seeing the finished result, starting from working code |
-| How | Paste the prompt in [PROMPT.md](PROMPT.md) into the Code tab after `/app` | `npm run dev -w samples/admins/adoption-license-insights/app` |
+| Where you are | What to do |
+|---|---|
+| Copilot Code, with this repo as a project | Ask: **"Build the Adoption & License Insights sample."** |
+| Copilot Code, anywhere else | Paste the prompt from [PROMPT.md](PROMPT.md) after `/app` |
+| Your own machine | Reference source is coming. Until then, use the prompt card. |
 
 ## What it does
 

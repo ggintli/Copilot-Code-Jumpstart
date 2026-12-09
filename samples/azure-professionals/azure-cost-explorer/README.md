@@ -11,12 +11,13 @@ status: preview
 
 A shareable Azure cost dashboard for team leads: breakdowns by service, resource group and tag, budgets with alerts, anomaly detection and untagged spend.
 
-## Two ways to use it
+## Use it
 
-| | Recreate it with Copilot Code | Run the reference source |
-|---|---|---|
-| Best for | Learning, customizing, your own variant | Seeing the finished result, starting from working code |
-| How | Paste the prompt in [PROMPT.md](PROMPT.md) into the Code tab after `/app` | `npm run dev -w samples/azure-professionals/azure-cost-explorer/app` |
+| Where you are | What to do |
+|---|---|
+| Copilot Code, with this repo as a project | Ask: **"Build the Azure Cost Explorer sample."** |
+| Copilot Code, anywhere else | Paste the prompt from [PROMPT.md](PROMPT.md) after `/app` |
+| Your own machine | Reference source is coming. Until then, use the prompt card. |
 
 ## What it does
 

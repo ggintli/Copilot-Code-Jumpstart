@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">Copilot Code Jumpstart</title>
+  <desc id="desc">Sample apps, best practices, admin tools and helpful resources: everything you can build with Copilot Code.</desc>
+  <defs>
+    <!-- Light "sky" background with the Copilot green (#9BC72A) and teal (#00B291) accents. -->
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#F4F7EE"/>
+      <stop offset="1" stop-color="#E8F4EF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9BC72A"/>
+      <stop offset="1" stop-color="#00B291"/>
+    </linearGradient>
+    <!-- Darker green/teal for text, so "Jumpstart" keeps at least 3:1 contrast on the light background. -->
+    <linearGradient id="word" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5C8A0E"/>
+      <stop offset="1" stop-color="#008C72"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="70"/>
+    </filter>
+    <clipPath id="card">
+      <rect width="1280" height="320" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="320" fill="url(#sky)"/>
+    <g filter="url(#blur)">
+      <circle cx="1090" cy="30" r="170" fill="#9BC72A" fill-opacity="0.45"/>
+      <circle cx="1230" cy="250" r="150" fill="#00B291" fill-opacity="0.35"/>
+      <circle cx="900" cy="330" r="130" fill="#BFE6F5" fill-opacity="0.8"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="319" rx="24" fill="none" stroke="#DCE6D3"/>
+
+  <!-- 14-degree sheared frame with rounded corners, holding a neutral code mark (not a product logo). -->
+  <g transform="translate(120 100)">
+    <rect width="112" height="120" rx="26" fill="url(#accent)" transform="skewX(-14)"/>
+    <path d="M28 40 L10 60 L28 80 M58 40 L76 60 L58 80 M49 34 L37 86" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" transform="translate(-2 0)"/>
+  </g>
+
+  <g font-family="'Segoe UI Variable Display', 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="262" y="156" font-size="60" font-weight="700" fill="#323139">Copilot Code <tspan fill="url(#word)">Jumpstart</tspan></text>
+    <text x="264" y="204" font-size="24" font-weight="600" fill="#323139">Sample apps · Best practices · Admin tools · Helpful resources</text>
+    <text x="264" y="242" font-size="18" fill="#55545C">Everything you can build with Copilot Code, for admins, Azure pros, makers and everyone else</text>
+  </g>
+</svg>

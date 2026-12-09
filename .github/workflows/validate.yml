@@ -44,5 +44,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: npm install
-      - run: npm run build
+      - name: Build sample apps (skipped until reference source exists)
+        run: |
+          if ls samples/*/*/app/package.json tools/*/app/package.json >/dev/null 2>&1; then
+            npm install --no-audit --no-fund
+            npm run build
+          else
+            echo "No sample apps yet; nothing to build."
+          fi

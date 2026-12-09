@@ -1,4 +1,4 @@
-# Helpful links
+# Helpful resources
 
 Public, curated resources grouped by who they help most. Every link was checked when it was added; if one breaks, please [open an issue](../../../issues).
 
@@ -6,6 +6,7 @@ Public, curated resources grouped by who they help most. Every link was checked 
 
 | Resource | Why it's useful |
 |---|---|
+| [Copilot Code overview](https://learn.microsoft.com/en-us/copilot/code/overview) | What the Code tab does, projects, GitHub, and local vs cloud sessions |
 | [What is Copilot Managed Runtime](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/overview) | The four ways to create an app (Cowork, Copilot Studio, Copilot Code, SDK) and where apps run |
 | [Copilot Managed Runtime documentation](https://learn.microsoft.com/en-us/microsoft-365/copilot-managed-runtime/) | Full docs hub: create, develop, manage, secure |
 | [microsoft/Copilot-Managed-Runtime](https://github.com/microsoft/Copilot-Managed-Runtime) | Official templates, samples, the coding-agent plugin, and public issues |

@@ -26,4 +26,4 @@ You know the process and the people. Copilot Code turns that knowledge into a re
 
 ## Links
 
-See [Helpful links › Citizen developers](../links/helpful-links.md#citizen-developers).
+See [Helpful resources › Citizen developers](../links/helpful-links.md#citizen-developers).

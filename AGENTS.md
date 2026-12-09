@@ -6,12 +6,28 @@ Guidance for AI coding agents (Copilot Code, GitHub Copilot, and others) working
 
 A public jumpstart for **Copilot Code**: prompt cards and reference apps in the **Copilot Managed Runtime** app format, plus best practices, links and admin tools. Content is organized by persona: `admins`, `azure-professionals`, `citizen-developers`, `information-workers`.
 
+## Helping a user in a Copilot Code session
+
+Most people open this repo as a project in Copilot Code to **build** something, not to edit the repo. Match the request to a skill in `.github/skills/`:
+
+| The user wants to… | Skill |
+|---|---|
+| See which samples exist, or build/try one ("Build the My Week sample") | `build-sample` |
+| Use real data in an app they built ("Connect it to SharePoint") | `connect-real-data` |
+| Turn an idea or app into a prompt card, or contribute a sample | `create-prompt-card` |
+
+- Build user apps in `my-apps/<name>/` (git-ignored) or through Code's `/app` flow. Never inside `samples/` or `tools/`.
+- Answer questions about Copilot Code, governance or connectors from `getting-started/`, `best-practices/` and `links/helpful-links.md` first, and link to those pages.
+- Keep the user in control: show plans for bigger changes, confirm before anything that publishes, shares or writes to real data.
+
 ## Layout
 
 - `samples/<persona>/<app>/README.md`: overview with YAML front matter (title, persona, level, data, connectors, status).
 - `samples/<persona>/<app>/PROMPT.md`: the prompt card. Pasting the prompt into Copilot Code (`/app`) must reproduce the app.
-- `samples/<persona>/<app>/app/`: reference source. React + TypeScript + Vite, the Copilot Managed Runtime SDK (`@microsoft/cmr-apps`) and the Vite plugin (`@microsoft/cmr-apps-vite-plugin`).
+- `samples/<persona>/<app>/app/`: reference source (being added). React + TypeScript + Vite, the Copilot Managed Runtime SDK (`@microsoft/cmr-apps`) and the Vite plugin (`@microsoft/cmr-apps-vite-plugin`).
 - `tools/`: admin and pro helper tools (prompt cards first; source optional).
+- `.github/skills/`: skills for Copilot Code sessions in this repo.
+- `assets/`: images for the README.
 - `getting-started/`, `best-practices/`, `links/`, `personas/`, `templates/`: documentation.
 
 ## Rules

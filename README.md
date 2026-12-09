@@ -1,76 +1,73 @@
-# Copilot Code Jumpstart
+<p align="center">
+  <img src="assets/header.svg" alt="Copilot Code Jumpstart" width="100%">
+</p>
 
-**Ready-to-use prompts, sample apps, best practices and admin tools for building apps with Copilot Code.**
+<p align="center">
+  <b>Describe an app. Copilot Code builds it. Your tenant governs it.</b><br>
+  Sample apps, best practices, admin tools and helpful resources: everything you can build with Copilot Code.
+</p>
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+<p align="center">
+  <a href="#use-it-in-copilot-code">Quickstart</a> ·
+  <a href="samples/README.md">Samples</a> ·
+  <a href="getting-started/">Getting started</a> ·
+  <a href="best-practices/">Best practices</a> ·
+  <a href="tools/">Admin tools</a> ·
+  <a href="links/helpful-links.md">Helpful resources</a>
+</p>
 
-Copilot Code is the coding workspace in the Microsoft Copilot app. Describe an app, and Copilot builds it as a **Copilot Managed Runtime** app: hosted by Microsoft, signed in with Microsoft Entra, governed by your tenant's policies, and visible to admins. This repo helps you go from idea to a shared app faster, whatever your role.
+---
 
-## Quickstart (2 minutes)
+## Use it in Copilot Code
 
-1. Open a prompt card, for example [Team Project Tracker](samples/citizen-developers/team-project-tracker/PROMPT.md).
-2. Copy the prompt.
-3. Open the **Code** tab in Microsoft Copilot, type `/app` and paste it.
-4. Watch Copilot build a working app with sample data, then keep improving it by chatting.
+1. In the **Code** tab of Microsoft Copilot, add this repository as a project.
+2. Start a session and ask for an app, for example: **"Build the Team Project Tracker sample."**
+3. Copilot reads the sample's prompt card, builds the app with sample data and opens a preview. Keep chatting to make it yours.
 
-Prefer code? Run any reference app locally:
+No project needed: you can also copy any `PROMPT.md` into the Code tab after `/app`.
 
-```bash
-npm install
-npm run dev -w samples/citizen-developers/team-project-tracker/app
-```
+### Things to ask
 
-## Choose your path
-
-| I am… | Start here | Try first |
-|---|---|---|
-| 🛡️ **An admin** | [Admins guide](personas/admins.md) | [Admin Mission Control](tools/admin-mission-control/) |
-| ☁️ **An Azure professional** | [Azure professionals guide](personas/azure-professionals.md) | [Azure Cost Explorer](samples/azure-professionals/azure-cost-explorer/) |
-| 🧩 **A citizen developer** | [Citizen developers guide](personas/citizen-developers.md) | [Team Project Tracker](samples/citizen-developers/team-project-tracker/) |
-| 💼 **An information worker** | [Information workers guide](personas/information-workers.md) | [My Week](samples/information-workers/my-week/) |
-
-## What's inside
-
-| Folder | What you'll find |
+| Ask Copilot | What happens |
 |---|---|
-| [`getting-started/`](getting-started/) | Four short steps: first app, iterate, connect real data, publish and share |
-| [`samples/`](samples/) | 11 sample apps by persona. Each has a prompt card (`PROMPT.md`) and reference source (`app/`) |
-| [`tools/`](tools/) | Admin helper tools, starting with **Admin Mission Control** |
-| [`best-practices/`](best-practices/) | Prompting, quality, data and connectors, governance, lifecycle, licensing |
-| [`links/`](links/helpful-links.md) | Curated public links by persona |
-| [`templates/`](templates/) | Prompt card and sample README templates for your own apps |
+| "Which samples are there for admins?" | Lists the samples for that persona |
+| "Build the My Week sample." | Builds the app from its prompt card, with sample data |
+| "Connect it to my SharePoint list." | Swaps sample data for a real connector, one collection at a time |
+| "Turn my idea into a prompt card." | Writes a reusable prompt card from the repo template |
 
-See the full [sample catalog](samples/README.md).
+## Samples
 
-## How every sample works
+| | App | What it does |
+|---|---|---|
+| 🛡️ Admins | [Admin Mission Control](tools/admin-mission-control/) | Live inventory, Copilot Credits, storage and data policies for every managed app |
+| | [Adoption & License Insights](samples/admins/adoption-license-insights/) | Adoption by department, idle licenses and champions |
+| | [Publishing Review Board](samples/admins/publishing-review-board/) | Risk-scored review before apps and agents are shared widely |
+| ☁️ Azure pros | [Azure Cost Explorer](samples/azure-professionals/azure-cost-explorer/) | Cost by service and tag, budgets, anomalies, untagged spend |
+| | [Tagging & Compliance Auditor](samples/azure-professionals/tagging-compliance-auditor/) | Tag compliance with copy-ready fix commands |
+| | [Incident & Runbook Board](samples/azure-professionals/incident-runbook-board/) | Incidents, timelines, runbook checklists and metrics |
+| 🧩 Makers | [Team Project Tracker](samples/citizen-developers/team-project-tracker/) | Board, owners, blockers and progress |
+| | [Event & Training Registration](samples/citizen-developers/event-registration/) | Seats, waitlists, check-in and export |
+| | [Asset Check-in/out](samples/citizen-developers/asset-checkout/) | Lend equipment with barcode scan and overdue tracking |
+| 💼 Everyone | [My Week](samples/information-workers/my-week/) | Meeting prep, action items and a weekly summary |
+| | [Expense & Travel Calculator](samples/information-workers/expense-travel-calculator/) | Trip cost against policy, with approval |
+| | [Customer Feedback Analyzer](samples/information-workers/feedback-analyzer/) | Themes and sentiment from feedback CSVs |
 
-```mermaid
-flowchart LR
-  P[PROMPT.md<br/>prompt card] -->|paste after /app| C[Copilot Code]
-  S[app/<br/>reference source] -->|npm run dev| L[Local preview]
-  C --> M[(Sample data<br/>in the browser)]
-  L --> M
-  M -.->|when ready| R[(Real data via connectors<br/>SharePoint, Dataverse, Outlook...)]
-```
+Every sample starts with fictional data, so it works with no setup. When you're ready, connect real data through governed connectors such as SharePoint, Dataverse and Outlook.
 
-- **Mock-first:** every sample runs with fictional data and no setup.
-- **One data module:** switching to real connectors changes one folder (`src/data/`), not the UI.
-- **Built-in quality:** loading, empty and error states, accessible controls, and confirmations for risky actions.
-- **Standalone:** copy any `app/` folder and register it in your tenant with `ms app init`.
+## Learn
 
-## Contributing
+| Guide | For |
+|---|---|
+| [Copilot Code overview](https://learn.microsoft.com/en-us/copilot/code/overview) | What Copilot Code is, and local vs cloud sessions |
+| [Getting started](getting-started/) | Your first app, iterating, real data, publishing |
+| [Your role](personas/) | [Admins](personas/admins.md) · [Azure pros](personas/azure-professionals.md) · [Makers](personas/citizen-developers.md) · [Information workers](personas/information-workers.md) |
+| [Best practices](best-practices/) | Prompting, quality, connectors, governance, lifecycle, cost |
+| [Helpful resources](links/helpful-links.md) | Curated Microsoft Learn and GitHub resources by role |
 
-New sample, better prompt, broken link? Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). AI agents working in this repo should read [AGENTS.md](AGENTS.md).
+## Contribute
 
-## Support
+New sample, better prompt, broken link? See [CONTRIBUTING.md](CONTRIBUTING.md). You can ask Copilot Code to do most of the work: *"Turn my app into a prompt card for this repo."*
 
-Provided as-is, without warranty or SLA. Test in a non-production environment first. See [SUPPORT.md](SUPPORT.md). For platform issues, use [microsoft/Copilot-Managed-Runtime](https://github.com/microsoft/Copilot-Managed-Runtime/issues).
+---
 
-## Code of Conduct
-
-This project has adopted the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md).
-
-## Trademarks
-
-This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/legal/intellectualproperty/trademarks/usage/general). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party's policies.
+<sub>Community resources provided as-is, without warranty or SLA; test in a non-production environment first ([support](SUPPORT.md)). This project follows the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md). Use of Microsoft trademarks or logos must follow [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/legal/intellectualproperty/trademarks/usage/general) and must not cause confusion or imply Microsoft sponsorship.</sub>

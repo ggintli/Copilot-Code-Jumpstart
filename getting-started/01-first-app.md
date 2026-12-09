@@ -9,6 +9,10 @@ You'll recreate a sample app from its prompt card. No code, no setup.
 
 ## Steps
 
+**Easiest: use this repo as a Copilot Code project.** In the **Code** tab, add this GitHub repository as a project, start a session and ask **"Build the Team Project Tracker sample."** Copilot reads the prompt card and does the rest. Ask **"Which samples are there?"** to browse.
+
+**Or paste a prompt card anywhere:**
+
 1. Pick a sample from the [catalog](../samples/README.md). A good first one is [Team Project Tracker](../samples/citizen-developers/team-project-tracker/).
 2. Open its `PROMPT.md` and copy everything between **Prompt (copy from here)** and **(end of prompt)**.
 3. Open the **Code** tab in Microsoft Copilot and type `/app`.

@@ -13,12 +13,13 @@ A board and task tracker for team leads who run small projects in spreadsheets: 
 
 **A great first app.** It uses every pattern in this repo without any setup.
 
-## Two ways to use it
+## Use it
 
-| | Recreate it with Copilot Code | Run the reference source |
-|---|---|---|
-| Best for | Learning, customizing, your own variant | Seeing the finished result, starting from working code |
-| How | Paste the prompt in [PROMPT.md](PROMPT.md) into the Code tab after `/app` | `npm run dev -w samples/citizen-developers/team-project-tracker/app` |
+| Where you are | What to do |
+|---|---|
+| Copilot Code, with this repo as a project | Ask: **"Build the Team Project Tracker sample."** |
+| Copilot Code, anywhere else | Paste the prompt from [PROMPT.md](PROMPT.md) after `/app` |
+| Your own machine | Reference source is coming. Until then, use the prompt card. |
 
 ## What it does
 

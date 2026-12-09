@@ -25,4 +25,4 @@ You know infrastructure, identity and automation. Copilot Code lets you put a go
 
 ## Links
 
-See [Helpful links › Azure professionals](../links/helpful-links.md#azure-professionals).
+See [Helpful resources › Azure professionals](../links/helpful-links.md#azure-professionals).

@@ -11,12 +11,13 @@ status: preview
 
 An intake and review workflow for apps and agents before wide sharing: guided submission, a transparent risk score, a reviewer checklist, decisions and a full audit trail.
 
-## Two ways to use it
+## Use it
 
-| | Recreate it with Copilot Code | Run the reference source |
-|---|---|---|
-| Best for | Learning, customizing, your own variant | Seeing the finished result, starting from working code |
-| How | Paste the prompt in [PROMPT.md](PROMPT.md) into the Code tab after `/app` | `npm run dev -w samples/admins/publishing-review-board/app` |
+| Where you are | What to do |
+|---|---|
+| Copilot Code, with this repo as a project | Ask: **"Build the Publishing Review Board sample."** |
+| Copilot Code, anywhere else | Paste the prompt from [PROMPT.md](PROMPT.md) after `/app` |
+| Your own machine | Reference source is coming. Until then, use the prompt card. |
 
 ## What it does
 

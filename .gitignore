@@ -12,6 +12,9 @@ generated/
 .ms/
 .env.local
 
+# Apps that users build from the prompt cards in Copilot Code sessions (see .github/skills/build-sample)
+my-apps/
+
 # Editors and OS
 .vscode/*
 !.vscode/extensions.json

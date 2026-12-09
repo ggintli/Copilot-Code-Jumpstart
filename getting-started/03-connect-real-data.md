@@ -14,10 +14,10 @@ Copilot adds the connector, generates the typed client, and updates `src/data/`.
 
 Requires Node.js 24.11 or later and access to a Copilot Managed Runtime-enabled tenant.
 
-1. **Copy the sample into its own folder.** It becomes your app's repository, so it can't stay inside this repo.
+1. **Move your app into its own folder, outside this repo.** `ms app init` turns that folder into your app's own Git repository, so it shouldn't sit inside the jumpstart checkout. If Copilot built it in `my-apps/<name>/`, ask Copilot Code to create a new project from that folder, or copy it out yourself:
    ```bash
-   cp -r samples/citizen-developers/team-project-tracker/app my-project-tracker   # PowerShell: Copy-Item -Recurse ...
-   cd my-project-tracker
+   cp -r my-apps/team-project-tracker ../team-project-tracker   # PowerShell: Copy-Item -Recurse
+   cd ../team-project-tracker
    npm install
    ```
 2. **Sign in:** `npx ms auth login`

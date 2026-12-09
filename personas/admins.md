@@ -26,4 +26,4 @@ You make it safe for everyone else to build. Start with governance, then give yo
 
 ## Links
 
-See [Helpful links › Admins](../links/helpful-links.md#admins).
+See [Helpful resources › Admins](../links/helpful-links.md#admins).

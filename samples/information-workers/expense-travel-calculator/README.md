@@ -13,12 +13,13 @@ Estimate a trip's cost, see policy warnings as you type, and route the request f
 
 > The travel policy in this sample is **fictional**. Replace it with your own before use.
 
-## Two ways to use it
+## Use it
 
-| | Recreate it with Copilot Code | Run the reference source |
-|---|---|---|
-| Best for | Learning, customizing, your own variant | Seeing the finished result, starting from working code |
-| How | Paste the prompt in [PROMPT.md](PROMPT.md) into the Code tab after `/app` | `npm run dev -w samples/information-workers/expense-travel-calculator/app` |
+| Where you are | What to do |
+|---|---|
+| Copilot Code, with this repo as a project | Ask: **"Build the Expense & Travel Request Calculator sample."** |
+| Copilot Code, anywhere else | Paste the prompt from [PROMPT.md](PROMPT.md) after `/app` |
+| Your own machine | Reference source is coming. Until then, use the prompt card. |
 
 ## What it does
 

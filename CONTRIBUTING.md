@@ -16,6 +16,8 @@ Personas are `admins`, `azure-professionals`, `citizen-developers` and `informat
 
 ## How to add a sample
 
+> **Tip:** open this repo as a project in Copilot Code and ask *"Turn my app idea into a prompt card for this repo."* The `create-prompt-card` skill in `.github/skills/` walks through the steps below for you.
+
 1. Copy [`templates/SAMPLE-README-TEMPLATE.md`](templates/SAMPLE-README-TEMPLATE.md) to `samples/<persona>/<app-name>/README.md` and fill in the front matter.
 2. Copy [`templates/PROMPT-CARD-TEMPLATE.md`](templates/PROMPT-CARD-TEMPLATE.md) to `PROMPT.md` and write the prompt.
 3. Build the app **in Copilot Code from your own prompt card**, then copy the result into `app/`. If the prompt doesn't reproduce the app, improve the prompt.
