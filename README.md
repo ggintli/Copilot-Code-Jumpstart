@@ -64,10 +64,18 @@ Every sample starts with fictional data, so it works with no setup. When you're 
 | [Best practices](best-practices/) | Prompting, quality, connectors, governance, lifecycle, cost |
 | [Helpful resources](links/helpful-links.md) | Curated Microsoft Learn and GitHub resources by role |
 
-## Contribute
+## Contributing
 
-New sample, better prompt, broken link? See [CONTRIBUTING.md](CONTRIBUTING.md). You can ask Copilot Code to do most of the work: *"Turn my app into a prompt card for this repo."*
+New sample, better prompt, broken link? Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). AI agents working in this repo should read [AGENTS.md](AGENTS.md). You can ask Copilot Code to do most of the work: *"Turn my app into a prompt card for this repo."*
 
----
+## Support
 
-<sub>Community resources provided as-is, without warranty or SLA; test in a non-production environment first ([support](SUPPORT.md)). This project follows the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md). Use of Microsoft trademarks or logos must follow [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/legal/intellectualproperty/trademarks/usage/general) and must not cause confusion or imply Microsoft sponsorship.</sub>
+Provided as-is, without warranty or SLA. Test in a non-production environment first. See [SUPPORT.md](SUPPORT.md). For platform issues, use [microsoft/Copilot-Managed-Runtime](https://github.com/microsoft/Copilot-Managed-Runtime/issues).
+
+## Code of Conduct
+
+This project has adopted the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Trademarks
+
+This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/legal/intellectualproperty/trademarks/usage/general). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party's policies.
