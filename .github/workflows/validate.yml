@@ -1,0 +1,48 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  guard:
+    name: No tenant-specific files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Block ms.config.json, generated/, .ms/ and .env.local
+        run: |
+          if git ls-files | grep -E '(^|/)(ms\.config\.json|\.env\.local)$|(^|/)generated/|(^|/)\.ms/'; then
+            echo "::error::Tenant-specific files must not be committed. See AGENTS.md."
+            exit 1
+          fi
+
+  links:
+    name: Check links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --accept 200,206,429
+            --exclude 'issues$'
+            --exclude-path node_modules
+            './**/*.md'
+          fail: true
+
+  build:
+    name: Build samples
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install
+      - run: npm run build

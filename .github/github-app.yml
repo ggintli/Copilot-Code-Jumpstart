@@ -1,0 +1,23 @@
+instructions: |
+  This is the Copilot Code Jumpstart repository. Follow AGENTS.md.
+  Samples live in samples/<persona>/<app>/ with README.md, PROMPT.md and app/.
+  Each app/ is a standalone Copilot Managed Runtime app (React + TypeScript + Vite) that runs with mock data.
+  Never create or commit ms.config.json, generated/, .ms/ or .env.local.
+  Use fictional data only, and link only to public sources.
+
+scripts:
+  - name: Setup
+    command: npm install
+    triggers:
+      - session.create
+  - name: Build all samples
+    command: npm run build
+  - name: Run a sample (edit the path)
+    command: npm run dev -w samples/citizen-developers/team-project-tracker/app
+
+server_ready_pattern: '(?i)Local:\s+(https?://\S+)'
+auto_open_in_browser: true
+
+automation:
+  auto_issue_session: true
+  remote_control: false

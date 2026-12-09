@@ -1,0 +1,30 @@
+name: Problem with a sample
+description: A sample, prompt card or tool doesn't work as described.
+labels: ["bug"]
+body:
+  - type: input
+    id: sample
+    attributes:
+      label: Which sample or tool?
+      placeholder: samples/citizen-developers/team-project-tracker
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it fail?
+      options:
+        - Recreating it from the prompt card in Copilot Code
+        - Running the reference source with mock data
+        - Connecting real data
+        - Publishing or sharing
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include error messages. Remove tenant IDs, environment IDs, app IDs and personal data.
+    validations:
+      required: true

@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.log
+
+# Copilot Managed Runtime: per-app, per-tenant state. Never commit these to this repo.
+# They are created when YOU run `ms app init` in your own copy of a sample.
+ms.config.json
+generated/
+.ms/
+.env.local
+
+# Editors and OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

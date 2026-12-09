@@ -1,0 +1,34 @@
+name: Sample or tool idea
+description: Suggest a new app, prompt card or helper tool for Copilot Code.
+labels: ["idea"]
+body:
+  - type: dropdown
+    id: persona
+    attributes:
+      label: Who is it for?
+      options:
+        - Admins
+        - Azure professionals
+        - Citizen developers
+        - Information workers
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Business problem
+      description: What job does this app do, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data sources
+      description: Which connectors or data would a real version use (for example SharePoint, Dataverse, Office 365 Outlook)?
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public content
+      options:
+        - label: This idea contains no customer names, internal links or confidential information.
+          required: true
